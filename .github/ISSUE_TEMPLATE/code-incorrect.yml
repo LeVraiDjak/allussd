@@ -56,7 +56,7 @@ body:
         - "Rien ne se passe"
         - "Message d'erreur affiché à l'écran"
         - "Ouvre un autre menu que celui attendu"
-        - "Fonctionne, mais le nom ou la description est faux"
+        - "Fonctionne, mais le nom ou la description est à revoir"
         - "Autre"
     validations:
       required: true
