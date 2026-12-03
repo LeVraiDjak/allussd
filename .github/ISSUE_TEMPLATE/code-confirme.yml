@@ -68,12 +68,6 @@ body:
         La première ligne de l'écran obtenu, ou une capture. C'est ce qui permet de vérifier que le code
         ouvre bien le service annoncé et pas un menu voisin.
       placeholder: "Écran obtenu : « Votre solde est de 1 250 FCFA »"
-  - type: input
-    id: dataset-id
-    attributes:
-      label: Identifiant du code (facultatif)
-      description: Affiché en bas de la fiche du code dans l'application.
-      placeholder: ci.orange.balance
   - type: markdown
     attributes:
       value: |

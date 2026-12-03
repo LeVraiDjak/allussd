@@ -51,11 +51,13 @@ body:
     id: resultat
     attributes:
       label: Que se passe-t-il quand vous le composez ?
+      description: Les mêmes réponses que dans l'application.
       options:
-        - "B. Un message d'erreur s'affiche"
-        - "C. Il ne se passe rien du tout"
-        - "D. Ça marche, mais ça n'affiche pas ce qui est annoncé"
-        - "A. Ça marche comme annoncé (je signale autre chose)"
+        - "Rien ne se passe"
+        - "Message d'erreur affiché à l'écran"
+        - "Ouvre un autre menu que celui attendu"
+        - "Fonctionne, mais le nom ou la description est faux"
+        - "Autre"
     validations:
       required: true
   - type: textarea
@@ -74,11 +76,5 @@ body:
       label: Vous connaissez le bon code ? (facultatif)
       description: Si vous savez quel code fait vraiment ce qui est annoncé, indiquez-le.
       placeholder: "#124*68#"
-  - type: input
-    id: dataset-id
-    attributes:
-      label: Identifiant du code (facultatif)
-      description: Affiché en bas de la fiche du code dans l'application.
-      placeholder: ci.orange.call-me-back
 assignees:
   - LeVraiDjak
