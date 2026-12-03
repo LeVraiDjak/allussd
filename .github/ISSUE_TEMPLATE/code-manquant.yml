@@ -33,11 +33,12 @@ body:
       placeholder: MTN Cameroun
     validations:
       required: true
-  - type: input
+  - type: textarea
     id: code
     attributes:
       label: "Le code · The code"
       placeholder: "*123*99#"
+      render: text
     validations:
       required: true
   - type: input

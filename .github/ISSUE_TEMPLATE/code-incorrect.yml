@@ -29,11 +29,12 @@ body:
       placeholder: Orange CI
     validations:
       required: true
-  - type: input
+  - type: textarea
     id: code
     attributes:
       label: "Le code tel qu'il apparaît dans l'application · Code as shown in the app"
       placeholder: "#124*68#"
+      render: text
     validations:
       required: true
   - type: dropdown
@@ -77,11 +78,12 @@ body:
       placeholder: "Message affiché : « Service momentanément indisponible »"
     validations:
       required: true
-  - type: input
+  - type: textarea
     id: correction
     attributes:
       label: "Vous connaissez le bon code ? (facultatif) · Know the right code? (optional)"
       description: "Si vous savez quel code fait vraiment ce qui est annoncé, indiquez-le. · If you know which code really does it."
       placeholder: "#124*68#"
+      render: text
 assignees:
   - LeVraiDjak
