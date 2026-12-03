@@ -1,5 +1,5 @@
-name: Un code marche (le confirmer)
-description: Un code marqué « non vérifié » dans l'application fait bien ce qui est annoncé.
+name: "Un code marche (le confirmer) · A code works (confirm it)"
+description: "Un code marqué « non vérifié » dans l'application fait bien ce qui est annoncé. · An “unverified” code does what it says."
 title: "[Confirmé] "
 labels: ["code-confirme"]
 body:
@@ -16,57 +16,65 @@ body:
         Un code qui coûte de l'argent (achat de forfait, transfert) : **arrêtez-vous au premier écran**,
         n'allez pas jusqu'à la validation. Voir le premier écran suffit à confirmer que le code ouvre le
         bon service.
+
+        *EN: thank you! “Unverified” doesn't mean broken: no one has dialed it on site yet, and your
+        confirmation removes the mention for everyone. This page is public: no phone number. For a code
+        that costs money, stop at the first screen: it is enough to confirm it.*
   - type: input
     id: pays
     attributes:
-      label: Pays
-      description: Le pays où vous avez composé le code, avec une SIM locale.
+      label: "Pays · Country"
+      description: "Le pays où vous avez composé le code, avec une SIM locale. · Where you dialed it, with a local SIM."
       placeholder: Côte d'Ivoire
     validations:
       required: true
   - type: input
     id: operateur
     attributes:
-      label: Opérateur
+      label: "Opérateur · Operator"
       placeholder: Orange CI
     validations:
       required: true
   - type: input
     id: code
     attributes:
-      label: Le code tel qu'il apparaît dans l'application
+      label: "Le code tel qu'il apparaît dans l'application · Code as shown in the app"
       placeholder: "#124*68#"
     validations:
       required: true
   - type: dropdown
     id: sur-place
     attributes:
-      label: Où étiez-vous quand vous l'avez composé ?
-      description: >
+      label: "Où étiez-vous quand vous l'avez composé ? · Where were you when you dialed it?"
+      description: |
         Un code composé depuis un autre pays, ou sur l'opérateur d'à côté, ne dit rien de celui-ci :
         c'est la raison d'être de cette question.
+
+        *EN: a code dialed from abroad, or on another operator, says nothing about this one.*
       options:
-        - "Dans le pays, avec une SIM de cet opérateur"
-        - "Dans le pays, mais avec une SIM d'un autre opérateur"
-        - "Depuis un autre pays (en roaming)"
+        - "Dans le pays, avec une SIM de cet opérateur · In the country, with this operator's SIM"
+        - "Dans le pays, mais avec une SIM d'un autre opérateur · In the country, another operator's SIM"
+        - "Depuis un autre pays (en roaming) · From abroad (roaming)"
     validations:
       required: true
   - type: dropdown
     id: resultat
     attributes:
-      label: Qu'avez-vous obtenu ?
+      label: "Qu'avez-vous obtenu ? · What did you get?"
       options:
-        - "A. Le menu ou l'information annoncée s'affiche"
-        - "A. Ça marche, mais le nom ou la description mériterait d'être précisé (dites-le en dessous)"
+        - "A. Le menu ou l'information annoncée s'affiche · The announced menu or info shows"
+        - "A. Ça marche, mais le nom ou la description mériterait d'être précisé (dites-le en dessous) · Works, but name or description could be clearer (say below)"
     validations:
       required: true
   - type: textarea
     id: detail
     attributes:
-      label: Ce que vous avez vu (facultatif, mais très utile)
-      description: >
+      label: "Ce que vous avez vu (facultatif, mais très utile) · What you saw (optional, very useful)"
+      description: |
         La première ligne de l'écran obtenu, ou une capture. C'est ce qui permet de vérifier que le code
         ouvre bien le service annoncé et pas un menu voisin.
+
+        *EN: the first line of the screen you got, or a screenshot.*
       placeholder: "Écran obtenu : « Votre solde est de 1 250 FCFA »"
   - type: markdown
     attributes:
@@ -74,5 +82,8 @@ body:
         **Ce qui se passe ensuite** : la mention « non vérifié » est retirée dès qu'**une confirmation**
         arrive. Un seul signalement d'échec, lui, ne suffit pas à retirer un code : un échec peut venir
         du réseau.
+
+        *EN: the “unverified” mention is removed as soon as one confirmation arrives. A single failure
+        report doesn't remove a code: a failure can come from the network.*
 assignees:
   - LeVraiDjak

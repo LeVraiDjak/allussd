@@ -1,5 +1,5 @@
-name: Un numéro d'urgence est faux, obsolète ou manquant
-description: Police, gendarmerie, pompiers, SAMU... signalez un numéro à corriger ou un service absent.
+name: "Un numéro d'urgence est faux, obsolète ou manquant · An emergency number is wrong or missing"
+description: "Police, gendarmerie, pompiers, SAMU... signalez un numéro à corriger ou un service absent. · Report a number to fix or a missing service."
 title: "[Urgence] "
 labels: ["numero-urgence"]
 body:
@@ -11,61 +11,67 @@ body:
 
         Ces numéros peuvent servir dans l'urgence : si vous avez un doute, préférez une source
         officielle (site du gouvernement, de l'opérateur) à un souvenir approximatif.
+
+        *EN: thank you! This page is public: no personal phone number. These numbers may be used in an
+        emergency: if in doubt, prefer an official source to memory.*
   - type: input
     id: pays
     attributes:
-      label: Pays
+      label: "Pays · Country"
       placeholder: Côte d'Ivoire
     validations:
       required: true
   - type: dropdown
     id: service
     attributes:
-      label: Service concerné
+      label: "Service concerné · Service"
       options:
         - Police
         - Gendarmerie
-        - Pompiers
-        - SAMU / secours médical
-        - Autre service, absent de la liste
+        - "Pompiers · Fire brigade"
+        - "SAMU / secours médical · Ambulance"
+        - "Autre service, absent de la liste · Other service, not listed"
     validations:
       required: true
   - type: input
     id: numero
     attributes:
-      label: Le numéro tel qu'il apparaît dans l'application
-      description: Laissez vide si le service manque entièrement de la liste.
+      label: "Le numéro tel qu'il apparaît dans l'application · Number as shown in the app"
+      description: "Laissez vide si le service manque entièrement de la liste. · Leave empty if the service is missing."
       placeholder: "180"
   - type: dropdown
     id: probleme
     attributes:
-      label: Qu'est-ce qui ne va pas ?
+      label: "Qu'est-ce qui ne va pas ? · What's wrong?"
       options:
-        - "Le numéro ne fonctionne pas, ou tombe sur quelqu'un d'autre"
-        - "Le numéro a changé"
-        - "Un service manque entièrement dans la liste"
-        - Autre
+        - "Le numéro ne fonctionne pas, ou tombe sur quelqu'un d'autre · Doesn't work, or reaches someone else"
+        - "Le numéro a changé · The number changed"
+        - "Un service manque entièrement dans la liste · A service is missing"
+        - "Autre · Other"
     validations:
       required: true
   - type: input
     id: correction
     attributes:
-      label: Numéro correct, si vous le connaissez (facultatif)
+      label: "Numéro correct, si vous le connaissez (facultatif) · Correct number, if known (optional)"
       placeholder: "110"
   - type: textarea
     id: source
     attributes:
-      label: Comment le savez-vous ?
-      description: >
+      label: "Comment le savez-vous ? · How do you know?"
+      description: |
         Une source officielle (site du gouvernement, de l'opérateur téléphonique) compte plus qu'un
         souvenir approximatif. L'avoir composé vous-même récemment compte aussi.
+
+        *EN: an official source (government or operator site) counts more than memory. Having dialed it
+        recently counts too.*
       placeholder: "Site officiel du ministère de l'Intérieur, consulté le ..."
     validations:
       required: true
   - type: textarea
     id: detail
     attributes:
-      label: Détail (facultatif)
-      description: Tout ce qui peut aider, comme une capture d'écran, du contexte ou un lien vers une source.
+      label: "Détail (facultatif) · Details (optional)"
+      description: "Tout ce qui peut aider, comme une capture d'écran, du contexte ou un lien vers une source. · Anything that helps: screenshot, context, link."
 assignees:
   - LeVraiDjak

@@ -1,5 +1,5 @@
-name: Un code ne marche pas
-description: Un code affiché dans l'application ne fait pas ce qui est annoncé.
+name: "Un code ne marche pas · A code doesn't work"
+description: "Un code affiché dans l'application ne fait pas ce qui est annoncé. · A code in the app doesn't do what it says."
 title: "[Code] "
 labels: ["code-incorrect"]
 body:
@@ -11,70 +11,77 @@ body:
 
         Un code qui coûte de l'argent (achat de forfait, transfert) : **arrêtez-vous au premier écran**,
         n'allez pas jusqu'à la validation.
+
+        *EN: thank you! This page is public: no phone number, nothing personal. For a code that costs
+        money, stop at the first screen.*
   - type: input
     id: pays
     attributes:
-      label: Pays
-      description: Le pays où vous avez composé le code.
+      label: "Pays · Country"
+      description: "Le pays où vous avez composé le code. · Where you dialed it."
       placeholder: Côte d'Ivoire
     validations:
       required: true
   - type: input
     id: operateur
     attributes:
-      label: Opérateur
+      label: "Opérateur · Operator"
       placeholder: Orange CI
     validations:
       required: true
   - type: input
     id: code
     attributes:
-      label: Le code tel qu'il apparaît dans l'application
+      label: "Le code tel qu'il apparaît dans l'application · Code as shown in the app"
       placeholder: "#124*68#"
     validations:
       required: true
   - type: dropdown
     id: reessaye
     attributes:
-      label: Avez-vous réessayé plus tard ?
-      description: >
+      label: "Avez-vous réessayé plus tard ? · Tried again later?"
+      description: |
         Un code peut échouer parce que le réseau est momentanément indisponible, puis fonctionner sans
         rien changer. Le message d'erreur du téléphone ne fait pas la différence entre un code invalide
         et une panne passagère, et c'est la cause n°1 des signalements qui font retirer un code que
         d'autres utilisent tous les jours.
+
+        *EN: a code can fail only because the network is down for a while. Try again at another time.*
       options:
-        - "Oui, il échoue à plusieurs reprises, à des moments différents"
-        - "Non, je ne l'ai essayé qu'une fois"
+        - "Oui, il échoue à plusieurs reprises, à des moments différents · Yes, it fails at different times"
+        - "Non, je ne l'ai essayé qu'une fois · No, I tried only once"
     validations:
       required: true
   - type: dropdown
     id: resultat
     attributes:
-      label: Que se passe-t-il quand vous le composez ?
-      description: Les mêmes réponses que dans l'application.
+      label: "Que se passe-t-il quand vous le composez ? · What happens when you dial it?"
+      description: "Les mêmes réponses que dans l'application. · Same answers as in the app."
       options:
-        - "Rien ne se passe"
-        - "Message d'erreur affiché à l'écran"
-        - "Ouvre un autre menu que celui attendu"
-        - "Fonctionne, mais le nom ou la description est à revoir"
-        - "Autre"
+        - "Rien ne se passe · Nothing happens"
+        - "Message d'erreur affiché à l'écran · Error message on screen"
+        - "Ouvre un autre menu que celui attendu · Opens another menu"
+        - "Fonctionne, mais le nom ou la description est à revoir · Works, but name or description needs revising"
+        - "Autre · Other"
     validations:
       required: true
   - type: textarea
     id: detail
     attributes:
-      label: Détail
-      description: >
+      label: "Détail · Details"
+      description: |
         Le plus utile de tout. Recopiez le message d'erreur exact, ou décrivez l'écran obtenu
         (« ça ouvre le menu Orange Money au lieu du solde »). Une capture d'écran est parfaite.
+
+        *EN: the most useful part. The exact error message, or the screen you got. A screenshot is perfect.*
       placeholder: "Message affiché : « Service momentanément indisponible »"
     validations:
       required: true
   - type: input
     id: correction
     attributes:
-      label: Vous connaissez le bon code ? (facultatif)
-      description: Si vous savez quel code fait vraiment ce qui est annoncé, indiquez-le.
+      label: "Vous connaissez le bon code ? (facultatif) · Know the right code? (optional)"
+      description: "Si vous savez quel code fait vraiment ce qui est annoncé, indiquez-le. · If you know which code really does it."
       placeholder: "#124*68#"
 assignees:
   - LeVraiDjak

@@ -1,5 +1,5 @@
-name: Proposer un code manquant
-description: Vous connaissez un code utile qui n'est pas dans l'application.
+name: "Proposer un code manquant · Suggest a missing code"
+description: "Vous connaissez un code utile qui n'est pas dans l'application. · You know a useful code that isn't in the app."
 title: "[Ajout] "
 labels: ["code-manquant"]
 body:
@@ -14,88 +14,96 @@ body:
         **Rien n'est publié automatiquement.** Chaque proposition est relue puis composée avant d'entrer
         dans l'application, où elle porte la mention « non vérifié » tant que personne ne l'a confirmée.
         Les codes qui effacent le téléphone ou détournent des appels ou de l'argent sont refusés.
+
+        *EN: thank you! This page is public: no phone number. You can suggest several codes in “Other
+        codes” below. Nothing is published automatically: each code is checked first, and codes that wipe
+        the phone or divert calls or money are refused.*
   - type: input
     id: pays
     attributes:
-      label: Pays
+      label: "Pays · Country"
       placeholder: Cameroun
     validations:
       required: true
   - type: input
     id: operateur
     attributes:
-      label: Opérateur
-      description: Si le code marche sur tous les opérateurs du pays, écrivez-le.
+      label: "Opérateur · Operator"
+      description: "Si le code marche sur tous les opérateurs du pays, écrivez-le. · If it works on every operator, say so."
       placeholder: MTN Cameroun
     validations:
       required: true
   - type: input
     id: code
     attributes:
-      label: Le code
+      label: "Le code · The code"
       placeholder: "*123*99#"
     validations:
       required: true
   - type: input
     id: nom
     attributes:
-      label: Nom court du code
-      description: Comment l'appeler dans la liste, en quelques mots.
+      label: "Nom court du code · Short name"
+      description: "Comment l'appeler dans la liste, en quelques mots. · What to call it in the list."
       placeholder: Solde des forfaits en cours
     validations:
       required: true
   - type: textarea
     id: usage
     attributes:
-      label: Ce que ça fait
+      label: "Ce que ça fait · What it does"
       placeholder: Affiche ce qu'il reste sur les forfaits en cours (internet, minutes, SMS).
     validations:
       required: true
   - type: dropdown
     id: categorie
     attributes:
-      label: Catégorie
+      label: "Catégorie · Category"
       options:
-        - Solde & compte
-        - Forfaits internet / data
-        - Appels
-        - Mobile money / paiement
-        - Réseau
-        - Téléphone / appareil
-        - Services & assistance
-        - Divers
-        - Je ne sais pas
+        - "Solde & compte · Balance & account"
+        - "Forfaits internet / data · Data bundles"
+        - "Appels · Calls"
+        - "Mobile money / paiement · Mobile money"
+        - "Réseau · Network"
+        - "Téléphone / appareil · Phone / device"
+        - "Services & assistance · Services & support"
+        - "Divers · Other"
+        - "Je ne sais pas · Not sure"
     validations:
       required: true
   - type: dropdown
     id: teste
     attributes:
-      label: Vous l'avez composé vous-même sur votre téléphone ?
-      description: Un code jamais testé reste utile. Il sera simplement marqué « non vérifié » en attendant.
+      label: "Vous l'avez composé vous-même sur votre téléphone ? · Did you dial it yourself?"
+      description: "Un code jamais testé reste utile. Il sera simplement marqué « non vérifié » en attendant. · An untested code is still useful: it will be marked “unverified”."
       options:
-        - "Oui, il marche"
-        - "Non, je le connais mais je ne l'ai pas testé récemment"
+        - "Oui, il marche · Yes, it works"
+        - "Non, je le connais mais je ne l'ai pas testé récemment · No, not tested recently"
     validations:
       required: true
   - type: textarea
     id: ecran
     attributes:
-      label: Ce qui s'affiche à l'écran (facultatif)
-      description: Le message ou le menu reçu après avoir composé le code, recopié tel quel. Ça permet de vérifier la proposition.
+      label: "Ce qui s'affiche à l'écran (facultatif) · What the screen shows (optional)"
+      description: |
+        Le message ou le menu reçu après avoir composé le code, recopié tel quel. Ça permet de vérifier
+        la proposition. Une capture d'écran est parfaite.
+
+        *EN: the message or menu you got, as is. A screenshot is perfect.*
       placeholder: "1. Solde  2. Forfaits  3. Transfert"
   - type: dropdown
     id: cout
     attributes:
-      label: Faut-il du crédit pour l'utiliser ? (facultatif)
+      label: "Faut-il du crédit pour l'utiliser ? (facultatif) · Needs credit? (optional)"
       options:
-        - "Non, gratuit"
-        - "Oui, il faut du crédit d'appel ou le code est payant"
-        - "Je ne sais pas"
+        - "Non, gratuit · No, free"
+        - "Oui, il faut du crédit d'appel ou le code est payant · Yes, needs credit or costs money"
+        - "Je ne sais pas · Not sure"
   - type: textarea
     id: autres
     attributes:
-      label: Autres codes (facultatif)
-      description: Un code par ligne, avec ce qu'il fait. Même ceux dont vous n'êtes pas sûr.
+      label: "Autres codes (facultatif) · Other codes (optional)"
+      description: "Un code par ligne, avec ce qu'il fait. Même ceux dont vous n'êtes pas sûr. · One per line, with what it does."
       placeholder: |
         *141# : connaître son numéro
         *121# : emprunter du crédit
